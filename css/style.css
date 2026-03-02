@@ -1,0 +1,76 @@
+@font-face {
+  font-family: 'Baloo';
+  src: url(../assets/baloo/Fonts/Baloo-Regular.ttf) format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body{ 
+    background-color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container{ 
+    background-color: #9EA6FF;
+    border-radius: 25px;
+    width: 80vw;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.title{ 
+    font-size: 2.8rem;
+    font-family: "Baloo";
+    margin-top: 0px;
+}
+
+.title_two{ 
+    font-size: 2rem;
+    font-family: 'Baloo';
+    color: white;
+}
+
+input{ 
+    display: flex;
+    flex-direction: column;
+    width: 50vw;
+    height: 5vh;
+    border-radius: 30px;
+    border: 2px;
+    border: 2px solid #6370FF;
+    font-family: 'Baloo';
+    color: #7E7E7E;
+
+}
+
+input::placeholder{ 
+    text-align: center;
+    font-size: 1rem;
+}
+
+button{ 
+    width: 50vw;
+    height: 5vh;
+    border-radius: 15px;
+    font-family: 'Baloo';
+    font-size: 1.5rem;
+    color: white;
+    background-color: #6370FF;
+    border: none;
+
+}
+
+form{ 
+    display: flex;
+    flex-direction: column;
+    gap: 1.3rem;
+}
